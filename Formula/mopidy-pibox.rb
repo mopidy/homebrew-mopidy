@@ -8,8 +8,8 @@ class MopidyPibox < Formula
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/mopidy/homebrew-mopidy/releases/download/mopidy-pibox-4.0.3"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "5db6339271c04deda8eec0325c14143247ced6ad62460424f4698296c5ac64bf"
+    root_url "https://github.com/mopidy/homebrew-mopidy/releases/download/mopidy-pibox-4.0.4"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "1affa182a13f94605482a44aef12697a6c59363c618b574b4aba6c7a2d0da713"
   end
 
   depends_on "mopidy/mopidy/mopidy"
