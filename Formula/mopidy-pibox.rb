@@ -3,8 +3,8 @@ class MopidyPibox < Formula
 
   desc "Party jukebox web client for the Mopidy music server"
   homepage "https://github.com/gbannerman/mopidy-pibox"
-  url "https://files.pythonhosted.org/packages/69/5f/3523317b8d1acdc3c568565cccb05898989bdd6e283495972fcaa1398f00/mopidy_pibox-4.0.3.tar.gz"
-  sha256 "80eaa4902481be226916a1abc80db160f222f5fc2c1d93f2f15e44b5d3cf3772"
+  url "https://files.pythonhosted.org/packages/d4/65/0b448828db1f9a04547632bad92e56da457b2917765d157dd87062e3e14e/mopidy_pibox-4.0.4.tar.gz"
+  sha256 "8c09683a66748234741a27e60f05eb95458d56216b2d3b605845baeb2434d90d"
   license "Apache-2.0"
 
   bottle do
