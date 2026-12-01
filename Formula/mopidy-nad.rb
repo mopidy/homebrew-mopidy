@@ -31,8 +31,9 @@ class MopidyNad < Formula
     # the brewed python processes at startup (also inside mopidy's venv, as
     # it is created with --system-site-packages).
     site_packages = Language::Python.site_packages("python3.14")
+    site_dir = libexec/site_packages
     (prefix/site_packages/"homebrew-mopidy-nad.pth").write \
-      "import site; site.addsitedir('#{libexec/site_packages}')\n"
+      "import site; site.addsitedir('#{site_dir}')\n"
   end
 
   test do
