@@ -1,0 +1,19 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>mopidy/infra//renovate/base"],
+  "packageRules": [
+    {
+      "description": "brew bump updates the formulas",
+      "matchManagers": ["homebrew"],
+      "enabled": false
+    },
+    {
+      "description": "Homebrew/actions has date versions, so a new year is not a breaking change",
+      "matchPackageNames": ["Homebrew/actions"],
+      "matchUpdateTypes": ["major"],
+      "dependencyDashboardApproval": false,
+      "groupName": "all non-major dependencies",
+      "groupSlug": "all-minor-patch"
+    }
+  ]
+}
