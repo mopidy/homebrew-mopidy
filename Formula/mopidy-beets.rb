@@ -8,8 +8,8 @@ class MopidyBeets < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/mopidy/homebrew-mopidy/releases/download/mopidy-beets-5.0.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "c11d75f4c1b91d5562c0e3245c97fab47a07de2ee736c37adc034519eebd9145"
+    root_url "https://github.com/mopidy/homebrew-mopidy/releases/download/mopidy-beets-5.1.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "2ded636b9f639e898bebf3d541caf75316257c8f813fe24ce55e4c0198f9d0ed"
   end
 
   depends_on "mopidy/mopidy/mopidy"
