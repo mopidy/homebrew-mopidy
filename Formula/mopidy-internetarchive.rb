@@ -8,8 +8,8 @@ class MopidyInternetarchive < Formula
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/mopidy/homebrew-mopidy/releases/download/mopidy-internetarchive-4.0.1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "d28f27eb35af4b6076e764f0a251ced6e577f7c6e6c8cfc42a21026d17e6179b"
+    root_url "https://github.com/mopidy/homebrew-mopidy/releases/download/mopidy-internetarchive-4.0.2"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "3f2b79de38c83c7ef499989bb5dbeee040a8ce7e21a2189d00b5901eb2b964c8"
   end
 
   depends_on "mopidy/mopidy/mopidy"
