@@ -3,8 +3,8 @@ class MopidyPodcastItunes < Formula
 
   desc "Apple iTunes Store podcast directory for Mopidy-Podcast"
   homepage "https://github.com/tkem/mopidy-podcast-itunes"
-  url "https://files.pythonhosted.org/packages/b3/2b/af399cb2ab12bb3a64bd9b943a21bbca57dcfdd37cf8b6eba1751deab9bb/mopidy_podcast_itunes-4.0.0.tar.gz"
-  sha256 "9e3ed0c9fc265e3e9b3c65fa90899d4cc3d88248619c13802467fac6392749d5"
+  url "https://files.pythonhosted.org/packages/c3/ac/984018dc0974a36dbd923fa7ef6f2f36031a39f5c92f2e8e58d54f502fc4/mopidy_podcast_itunes-4.0.1.tar.gz"
+  sha256 "aa1dfc4ae6312f3f94e8573ad758304555ba50f04eb20c08ecf182fa0caa7e46"
   license "Apache-2.0"
 
   bottle do
@@ -19,19 +19,9 @@ class MopidyPodcastItunes < Formula
 
   pypi_packages exclude_packages: %w[mopidy mopidy-podcast]
 
-  resource "certifi" do
-    url "https://files.pythonhosted.org/packages/a3/c2/24167ea9858356b47a87a50d39908bfdb72ceeefe0041586e704e5376b3a/certifi-2026.7.22.tar.gz"
-    sha256 "741e2c3b351ddf169a738da9f2c048608ff7f2c5cc02f1ebc6b118bb090d5d55"
-  end
-
   resource "charset-normalizer" do
-    url "https://files.pythonhosted.org/packages/e5/3f/143b048436775b0f76ac3eec145c019e8173ccc2885c8f20319b996d5e83/charset_normalizer-3.5.1.tar.gz"
-    sha256 "6117b84ea48435e5356dc737f5121485c30920ba43375fa7b434fd753df0eac3"
-  end
-
-  resource "idna" do
-    url "https://files.pythonhosted.org/packages/5f/f7/abb373e5757eaec4b922b92f97ec8d6d7e057cf06778247604fbc4e7c3f3/idna-3.19.tar.gz"
-    sha256 "5e0811a4383b21dc5838069f801c4fb62113b7447663d2530d2bd6e77b49bf15"
+    url "https://files.pythonhosted.org/packages/c2/c3/cae6d3bdefd96a941ffc247c714ac4babc488a69012e11c058f6c17c6c47/charset_normalizer-3.5.3.tar.gz"
+    sha256 "a250888753faa289e2997962fbb17c4960cbdb58575533ca6fceee68c224bdff"
   end
 
   resource "requests" do
@@ -40,8 +30,8 @@ class MopidyPodcastItunes < Formula
   end
 
   resource "urllib3" do
-    url "https://files.pythonhosted.org/packages/53/0c/06f8b233b8fd13b9e5ee11424ef85419ba0d8ba0b3138bf360be2ff56953/urllib3-2.7.0.tar.gz"
-    sha256 "231e0ec3b63ceb14667c67be60f2f2c40a518cb38b03af60abc813da26505f4c"
+    url "https://files.pythonhosted.org/packages/d4/a4/bbf89623456fed491a6620fb1983795ae40d3bdd29baa3816895f4047240/urllib3-2.8.1.tar.gz"
+    sha256 "e7d3300530d62cdca7358781619e2d9ec169098e948ec0a2c5bef45b652f6b95"
   end
 
   def install
