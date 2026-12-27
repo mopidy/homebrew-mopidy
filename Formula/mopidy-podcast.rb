@@ -8,8 +8,8 @@ class MopidyPodcast < Formula
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/mopidy/homebrew-mopidy/releases/download/mopidy-podcast-4.0.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "f358bc9828f990e30aa8e5cfaf5475e5b255f2542b4551a1b62f8070a749ddb1"
+    root_url "https://github.com/mopidy/homebrew-mopidy/releases/download/mopidy-podcast-4.0.1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "315fc702822517c0813bc5b901836434bf3fb7123f78579d9a8c0c5e1ae9bc3e"
   end
 
   depends_on "mopidy/mopidy/mopidy"
