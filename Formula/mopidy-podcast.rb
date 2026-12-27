@@ -3,8 +3,8 @@ class MopidyPodcast < Formula
 
   desc "Podcast backend for the Mopidy music server"
   homepage "https://github.com/tkem/mopidy-podcast"
-  url "https://files.pythonhosted.org/packages/3a/a4/721407fcc49340fbb0e3e77f4f95b575434a9833e218b88d6cd388e5b772/mopidy_podcast-4.0.0.tar.gz"
-  sha256 "12714c12125e56386bc0e02981e53dd96cd8646ada0454c09ed994b1ce36dfea"
+  url "https://files.pythonhosted.org/packages/41/ba/4aae8a7c799ab0360d136db420d9e3f61ae138d1478873585cc46aa412ab/mopidy_podcast-4.0.1.tar.gz"
+  sha256 "8583412be78b98e11d261533b13fe614085c119be946e2e396b3e519cd096316"
   license "Apache-2.0"
 
   bottle do
@@ -19,13 +19,13 @@ class MopidyPodcast < Formula
   pypi_packages exclude_packages: "mopidy"
 
   resource "cachetools" do
-    url "https://files.pythonhosted.org/packages/70/d2/47e8bc06fe2a06d3f5bdf20f1126ab66c4e99dc48d940e7ba873f7ac7131/cachetools-7.1.7.tar.gz"
-    sha256 "a3e2a00b14d8f8a6b70c1dae7b4685e7ad3bc965c5b42124a2d6ce895da6cf50"
+    url "https://files.pythonhosted.org/packages/70/8f/a366660659cbbb76e9667021694495a74d4078074320cd6d757aeaa79fa2/cachetools-8.0.5.tar.gz"
+    sha256 "cc2dbc2ee6c37e275b479eb2d3600582ac084a2018c19d2365be32f039264300"
   end
 
   resource "uritools" do
-    url "https://files.pythonhosted.org/packages/a3/0d/20d02264b6682f07e92cbf7ee43e5e803670d101a03ef204ba18368c321f/uritools-6.1.3.tar.gz"
-    sha256 "3a498e7e85ef3249343d5710618d641a414da0fbae6d23053ada7976ee83ea5f"
+    url "https://files.pythonhosted.org/packages/35/79/be30f7f63e7b28096171839b1cbad8542c26398c2999b3ec754b7047405b/uritools-7.0.3.tar.gz"
+    sha256 "4b3583376a3c050028ff618130f6d9aa5a4a53326a0642c9c1dad851dd82bfb4"
   end
 
   def install
